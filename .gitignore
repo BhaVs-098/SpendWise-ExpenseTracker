@@ -73,3 +73,40 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# React Native / Metro
+.expo/
+.expo-shared/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Android generated folders
+android/app/build/
+android/build/
+
+# iOS generated folders
+ios/build/
+
+# Android emulator crash reports
+*.zip
+
+# Mac system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# React Native Debugger
+.react-native/
+
+# Temporary files
+tmp/
+temp/
