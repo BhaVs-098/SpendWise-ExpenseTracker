@@ -1,11 +1,6 @@
 import React from 'react';
-import {
-  StyleSheet,
-  Text,
-  View,
-  StatusBar,
-} from 'react-native';
-import {SafeAreaView} from 'react-native-safe-area-context';
+import { StyleSheet, Text, View, StatusBar } from 'react-native';
+import { SafeAreaView } from 'react-native-safe-area-context';
 
 import LinearGradient from 'react-native-linear-gradient';
 
@@ -21,7 +16,7 @@ const SplashScreen = () => {
           end={{ x: 1, y: 1 }}
           style={styles.logoBox}
         >
-        <Text style={styles.rupee}>₹</Text>
+          <Text style={styles.rupee}>₹</Text>
         </LinearGradient>
         <Text style={styles.title}>SpendWise</Text>
         <Text style={styles.tagline}>Track every rupee</Text>
